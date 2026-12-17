@@ -32,6 +32,12 @@ Minimal, frosted-glass typing gate and session timer for **Android 12+** (`minSd
 ./gradlew testDebugUnitTest assembleRelease
 ```
 
+## Contributors
+
+- **Sifat** ([@sifat-939](https://github.com/sifat-939)) — Creator & Maintainer
+- **Claude** (Anthropic) — AI Development Partner
+- **Antigravity** (Google DeepMind) — AI Development Partner
+
 ## Privacy & License
 
 - [Privacy Policy](https://sifat-939.github.io/gate/privacy.html)
