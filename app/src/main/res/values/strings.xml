@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gate</string>
+    <string name="accessibility_service_label">Gate</string>
+    <string name="accessibility_service_desc">Shows the typing gate before opening selected apps.</string>
+    <string name="search_apps">Search apps</string>
+    <string name="permission_accessibility">Accessibility</string>
+    <string name="permission_overlay">Overlay</string>
+    <string name="permission_battery">Battery</string>
+    <string name="enable">Enable</string>
+    <string name="preview">Preview</string>
+    <string name="cancel">Cancel</string>
+    <string name="open">Open</string>
+    <string name="start">Start</string>
+    <string name="overlay_required_toast">Enable Overlay permission first</string>
+    <string name="no_apps_found">No apps found</string>
+    <string name="disclosure_title">Accessibility Disclosure</string>
+    <string name="disclosure_body">Gate uses Android\'s AccessibilityService API only to detect when a selected app opens so it can display the typing gate and end timed sessions. Gate never reads screen content, keystrokes in other apps, or collects any data. All data stays offline on your device.</string>
+    <string name="decline">Decline</string>
+    <string name="continue_action">Continue</string>
+</resources>

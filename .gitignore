@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+local.properties
+keystore.properties
+*.jks
+*.apk
+*.aab
+app/build/
+build/
+store-assets/*.mp4

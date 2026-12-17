@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gate — Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #0b0e13;
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #141820;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 28px 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 22px 0 8px; font-size: 16px; color: #ffffff; }
+    p, li { color: rgba(248, 250, 252, 0.78); font-size: 14.5px; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+    .meta { color: rgba(248, 250, 252, 0.5); font-size: 13px; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Gate</h1>
+    <div class="meta">Effective Date: 2026-12-17 &middot; Package: <code>com.sifat.appgate</code></div>
+
+    <h2>1. Offline by Design — Zero Data Collection</h2>
+    <p>Gate operates <strong>100% offline</strong> on your device and does not request the <code>INTERNET</code> permission. Gate does not collect, store, transmit, sell, or share any personal data, usage analytics, crash reports, or app activity with any third party.</p>
+
+    <h2>2. AccessibilityService API Usage</h2>
+    <p>Gate uses Android's <code>AccessibilityService</code> API strictly for its core self-control functionality:</p>
+    <ul>
+      <li><strong>Purpose:</strong> Detects when a user-selected application opens so Gate can display the typing challenge overlay and return to the Home screen when a timed session expires.</li>
+      <li><strong>No Content Reading:</strong> <code>canRetrieveWindowContent</code> is explicitly disabled (<code>false</code>). Gate never reads screen text, notifications, passwords, or keystrokes inside other apps.</li>
+      <li><strong>User Control:</strong> You can disable Accessibility access anytime in Android Settings (<em>Settings &rarr; Accessibility &rarr; Gate</em>).</li>
+    </ul>
+
+    <h2>3. Display Over Other Apps</h2>
+    <p>Gate uses <code>SYSTEM_ALERT_WINDOW</code> solely to render the typing gate, duration picker, and floating countdown pill over selected apps.</p>
+
+    <h2>4. Local Storage</h2>
+    <p>Your selected app list and daily bonus session count are stored locally in private device storage (<code>SharedPreferences</code>) and are permanently deleted when you uninstall Gate.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_base">#0B0E13</color>
+    <color name="bg_card">#141820</color>
+    <color name="bg_input">#202632</color>
+    <color name="border_subtle">#24FFFFFF</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#A3FFFFFF</color>
+    <color name="text_muted">#66FFFFFF</color>
+    <color name="switch_track_on">#4DFFFFFF</color>
+    <color name="switch_track_off">#1FFFFFFF</color>
+    <color name="switch_thumb_on">#FFFFFF</color>
+    <color name="switch_thumb_off">#80FFFFFF</color>
+</resources>

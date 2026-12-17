@@ -1,0 +1,2 @@
+-keep class com.sifat.appgate.GateAccessibilityService { *; }
+-keep class com.sifat.appgate.MainActivity { *; }
